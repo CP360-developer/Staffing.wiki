@@ -300,7 +300,7 @@ WHERE name = 'Nombre de la División';
 
 ### 4.6 Eliminar una División
 
-> ⚠️ **ADVERTENCIA:** Solo elimina divisiones que no tengan registros de staffing asociados.
+>  **ADVERTENCIA:** Solo elimina divisiones que no tengan registros de staffing asociados.
 
 **Por SQL:**
 
@@ -326,11 +326,11 @@ WHERE name = 'Nombre de la División';
 **Render** es una plataforma en la nube que aloja aplicaciones web y bases de datos. El proyecto "Staffing Month" está alojado en Render.
 
 **Características:**
-- ✅ Hosting automático de Frontend y Backend
-- ✅ Base de datos PostgreSQL incluida
-- ✅ Deployments automáticos desde GitHub (optional)
-- ✅ SSL/HTTPS automático
-- ✅ Logs y monitoreo
+-  Hosting automático de Frontend y Backend
+-  Base de datos PostgreSQL incluida
+-  Deployments automáticos desde GitHub (optional)
+-  SSL/HTTPS automático
+-  Logs y monitoreo
 
 ### 5.2 Acceso a Render
 
@@ -373,11 +373,11 @@ Una vez desplegado en Render, tendrás URLs para acceder:
 
 Haz un deploy manual cuando:
 
-- ✅ Realizaste cambios en el código
-- ✅ Actualizaste la base de datos
-- ✅ Necesitas que los cambios estén en producción
-- ✅ El auto-deploy no funcionó correctamente
-- ✅ Hiciste cambios de configuración
+-  Realizaste cambios en el código
+-  Actualizaste la base de datos
+-  Necesitas que los cambios estén en producción
+-  El auto-deploy no funcionó correctamente
+-  Hiciste cambios de configuración
 
 ### 6.2 Proceso de Deploy Manual - Opción 1: Desde GitHub
 
@@ -648,11 +648,9 @@ En caso de dudas o problemas:
 
 ## Notas Finales
 
-- 📌 **Siempre prueba localmente antes de desplegar**
-- 📌 **Mantén el código en GitHub actualizado**
-- 📌 **Monitorea los logs regularmente**
-- 📌 **Documenta cambios importantes**
-- 📌 **Haz backups regulares de la BD**
-- 📌 **Comunica cambios al equipo**
-
-¡Que todo funcione perfecto! 🚀
+-  **Siempre prueba localmente antes de desplegar**
+-  **Mantén el código en GitHub actualizado**
+-  **Monitorea los logs regularmente**
+-  **Documenta cambios importantes**
+-  **Haz backups regulares de la BD**
+-  **Comunica cambios al equipo**
