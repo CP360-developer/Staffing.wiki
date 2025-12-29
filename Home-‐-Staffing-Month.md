@@ -19,6 +19,8 @@
 - **URL de Producción:** [Staffing Month - Live](https://staffing-7lt9.onrender.com)
 - **Repositorio de Código:** [GitHub - CP360-developer/Staffing](https://github.com/CP360-developer/Staffing)
 - **Dashboard Render:** [Render - Staffing Services](https://dashboard.render.com/)
+- **Proyecto en Replit** [Replit - Staffing PostgreSQL](https://replit.com/@cp360developer/Staffing-PostgreSQL-CP360-Backup)
+- **Base de datos en Neon** [Neon - Staffing](https://console.neon.tech/app/projects/old-sun-73476831)
 
 ---
 
@@ -37,26 +39,33 @@
 ##  Estructura del Proyecto
 
 ```
-staffing-month/
-├── /frontend                  # Aplicación Frontend
-│   ├── /src
-│   │   ├── /components       # Componentes reutilizables
-│   │   ├── /pages            # Páginas principales
-│   │   ├── /styles           # Archivos CSS y estilos
-│   │   └── index.html        # HTML principal
-│   └── package.json
-├── /backend                   # Aplicación Backend / API
-│   ├── /src
-│   │   ├── /routes           # Rutas de la API
-│   │   ├── /controllers      # Lógica de negocio
-│   │   ├── /models           # Modelos de datos
-│   │   ├── /middleware       # Middleware (autenticación, etc)
-│   │   └── server.js         # Punto de entrada
-│   ├── package.json
-│   └── .env                  # Variables de entorno
-└── /database                  # Scripts SQL
-    ├── schema.sql            # Estructura de tablas
-    └── seed.sql              # Datos iniciales
+Staffing-PostgreSQL-CP360/
+├── /db                       # Configuración Base de datos
+│   ├── db.js                 # Estructura de la Base de datos
+├── /public                   # Frontend
+│   ├── /css
+│   │   ├── style.css         # Estilos de la pagina
+│   └── js
+│   │   ├── 5weeks.js         # Detección de las semanas por mes
+│   │   ├── main.js           # Lógica del frontend
+│   │   └── weeklyLogic       # Descarga de archivos en la BD
+│   ├── index.html            # HTML principal
+├── /src                      # Backend / API
+│   ├── /controllers                       # Controladores del backend
+│   │   ├── download.controller.js         # Lógica de descarga de archivos en la DB
+│   │   ├── excel.controller.js            # Controlador de la tabla excel_files
+│   │   ├── export.controller.js           # Unificación y exportación de archivos
+│   │   └── lob.controller.js              # Controlador de la tabla lob
+│   ├── /routes                        # Rutas API
+│   │   ├── download.routes.js         # Rutas del archivo download.controller.js
+│   │   ├── excel.routes.js            # Rutas del archivo excel.controller.js
+│   │   ├── export.routes.js           # Rutas del archivo export.controller.js
+│   │   └── lob.routes.js              # Rutas del archivo lob.controller.js
+├── .env                          # Variables de entorno
+├── .gitignore                    # Variables de git
+├── index.js                      # Index para la ejecución del proyecto
+├── package-lock.json 
+├── package.json
 ```
 
 ---
