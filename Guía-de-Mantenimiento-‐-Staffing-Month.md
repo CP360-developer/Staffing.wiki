@@ -84,10 +84,8 @@ Usuario → Frontend UI → Backend API → Base de Datos
 
 **URL del Repositorio:**
 ```
-https://github.com/[usuario]/staffing-month
+https://github.com/CP360-developer/Staffing
 ```
-
-> **Nota:** Reemplaza `[usuario]` con el usuario de GitHub donde está alojado el proyecto.
 
 ### 3.2 Estructura de Ramas (Branching)
 
@@ -96,9 +94,6 @@ Es común que el proyecto tenga las siguientes ramas:
 | Rama | Propósito |
 |------|-----------|
 | `main` | Código en producción (estable) |
-| `develop` | Rama de desarrollo (integración) |
-| `feature/*` | Nuevas características |
-| `bugfix/*` | Correcciones de errores |
 
 ### 3.3 Clonar el Repositorio
 
@@ -109,13 +104,13 @@ Si necesitas trabajar localmente en el proyecto:
 cd /ruta/a/tu/carpeta
 
 # Clona el repositorio
-git clone https://github.com/[usuario]/staffing-month.git
+git clone https://github.com/CP360-developer/Staffing
 
 # Entra al directorio del proyecto
 cd staffing-month
 
 # Si tienes acceso, usa SSH (más seguro)
-git clone git@github.com:[usuario]/staffing-month.git
+git clone git@github.com:CP360-developer/Staffing
 ```
 
 ### 3.4 Cambios y Actualizaciones
@@ -338,7 +333,7 @@ https://dashboard.render.com/
 **Para acceder:**
 1. Abre la URL en tu navegador
 2. Inicia sesión con tu cuenta (o solicita acceso)
-3. Busca el servicio "staffing-month" en la lista
+3. Busca el servicio "Staffing" en la lista
 
 ### 5.3 Estado de la Aplicación en Render
 
@@ -355,9 +350,8 @@ Una vez desplegado en Render, tendrás URLs para acceder:
 
 | Componente | URL |
 |------------|-----|
-| **Frontend** | `https://staffing-month.onrender.com` (o similar) |
-| **Backend/API** | `https://staffing-month-api.onrender.com` (o similar) |
-| **Base de Datos** | Host: `dpg-xxxxx.postgres.render.com` |
+| **WEB** | `https://staffing-7lt9.onrender.com` (Render)|
+| **Base de Datos** | Host: `https://console.neon.tech/app/projects/square-base-72482954` (Neon) |
 
 > **Nota:** Las URLs exactas aparecen en el dashboard de Render.
 
@@ -621,26 +615,13 @@ psql -h host -U usuario -d staffing_month < backup_fecha.sql
 
 | Recurso | URL |
 |---------|-----|
-| **GitHub Staffing Month** | https://github.com/[usuario]/staffing-month |
+| **GitHub Staffing Month** | https://github.com/CP360-developer/Staffing |
 | **Render Dashboard** | https://dashboard.render.com/ |
 | **Documentación Render** | https://render.com/docs |
-| **Documentación PostgreSQL** | https://www.postgresql.org/docs/ |
-| **Git Cheat Sheet** | https://git-scm.com/docs |
+| **Documentación PostgreSQL** | https://console.neon.tech/app/projects/square-base-72482954 |
 
 ---
 
-## 10. Contactos y Soporte
-
-En caso de dudas o problemas:
-
-| Aspecto | Contacto |
-|--------|----------|
-| **Código / GitHub** | [Tu nombre / Lead Developer] |
-| **Base de Datos** | [DBA o Backend Lead] |
-| **Render / Hosting** | [DevOps / Render Admin] |
-| **Funcionalidades** | [Product Owner / Manager] |
-
----
 
 ## Notas Finales
 
