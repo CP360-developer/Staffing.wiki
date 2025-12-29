@@ -29,37 +29,33 @@
 El proyecto está organizado de la siguiente manera:
 
 ```
-staffing-month/
-│
-├── /frontend                    # Aplicación Frontend
-│   ├── /src
-│   │   ├── /components         # Componentes reutilizables
-│   │   ├── /pages              # Páginas principales
-│   │   ├── /styles             # Archivos CSS
-│   │   ├── /assets             # Imágenes y recursos
-│   │   └── index.html          # HTML principal
-│   ├── package.json
-│   └── config.js               # Configuración del frontend
-│
-├── /backend                     # Aplicación Backend / API
-│   ├── /src
-│   │   ├── /routes             # Rutas de la API
-│   │   ├── /controllers        # Lógica de negocio
-│   │   ├── /models             # Modelos de datos
-│   │   ├── /middleware         # Middleware (autenticación, etc)
-│   │   ├── /config             # Configuración de la app
-│   │   └── server.js           # Punto de entrada
-│   ├── package.json
-│   └── .env                    # Variables de entorno
-│
-├── /database                    # Scripts y migraciones SQL
-│   ├── schema.sql              # Estructura de tablas
-│   ├── seed.sql                # Datos iniciales
-│   └── /migrations             # Migraciones de BD
-│
-├── .gitignore                  # Archivos ignorados en Git
-├── README.md                   # Documentación principal
-└── package.json                # Dependencias del proyecto
+Staffing-PostgreSQL-CP360/
+├── /db                       # Configuración Base de datos
+│   ├── db.js                 # Estructura de la Base de datos
+├── /public                   # Frontend
+│   ├── /css
+│   │   ├── style.css         # Estilos de la pagina
+│   └── js
+│   │   ├── 5weeks.js         # Detección de las semanas por mes
+│   │   ├── main.js           # Lógica del frontend
+│   │   └── weeklyLogic       # Descarga de archivos en la BD
+│   ├── index.html            # HTML principal
+├── /src                      # Backend / API
+│   ├── /controllers                       # Controladores del backend
+│   │   ├── download.controller.js         # Lógica de descarga de archivos en la DB
+│   │   ├── excel.controller.js            # Controlador de la tabla excel_files
+│   │   ├── export.controller.js           # Unificación y exportación de archivos
+│   │   └── lob.controller.js              # Controlador de la tabla lob
+│   ├── /routes                        # Rutas API
+│   │   ├── download.routes.js         # Rutas del archivo download.controller.js
+│   │   ├── excel.routes.js            # Rutas del archivo excel.controller.js
+│   │   ├── export.routes.js           # Rutas del archivo export.controller.js
+│   │   └── lob.routes.js              # Rutas del archivo lob.controller.js
+├── .env                          # Variables de entorno
+├── .gitignore                    # Variables de git
+├── index.js                      # Index para la ejecución del proyecto
+├── package-lock.json 
+├── package.json
 ```
 
 ### 2.2 Flujo de la Aplicación
