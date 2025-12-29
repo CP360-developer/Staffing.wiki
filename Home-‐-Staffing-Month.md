@@ -1,9 +1,3 @@
-#  Staffing Month
-
-**Gestión y planificación inteligente de la dotación de personal mensual**
-
----
-
 ##  Descripción General
 
 **Staffing Month** es una aplicación web diseñada para facilitar la gestión y planificación de la dotación de personal (staffing) a nivel mensual. Proporciona una interfaz intuitiva que permite visualizar y actualizar información de staffing por divisiones, combinando datos de múltiples fuentes para generar reportes consolidados.
