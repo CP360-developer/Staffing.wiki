@@ -72,26 +72,11 @@ Staffing-PostgreSQL-CP360/
 
 ##  ¿Qué Puedes Hacer con Staffing Month?
 
-### Para Administradores
--  Gestionar divisiones de la empresa
--  Configurar y mantener la estructura organizacional
--  Crear y editar registros de staffing
--  Monitorear métricas de personal
--  Generar reportes consolidados
-
-### Para Managers
--  Ver el staffing actual de su división
--  Planificar la dotación para meses futuros
--  Acceder a reportes históricos
--  Descargar datos para análisis adicional
--  Comparar contra objetivos planeados
-
-### Para Análisis
+### Análisis
 -  Exportar datos a Excel
 -  Analizar tendencias de staffing
 -  Identificar necesidades de personal
 -  Comparar real vs. planeado
--  Crear dashboards personalizados
 
 ---
 
@@ -109,10 +94,6 @@ Staffing-PostgreSQL-CP360/
 - **[Guía de Desarrollo](wiki/Desarrollo)** - Cómo trabajar con el código
 - **[Deploy & Mantenimiento](wiki/Deploy-y-Mantenimiento)** - Cómo desplegar cambios
 
-### Para Administradores
-- **[Configuración Inicial](wiki/Configuracion-Inicial)** - Setup del proyecto
-- **[Variables de Entorno](wiki/Variables-de-Entorno)** - Configuración de credenciales
-- **[Backups y Seguridad](wiki/Backups-y-Seguridad)** - Protección de datos
 
 ---
 
@@ -214,22 +195,6 @@ La aplicación utiliza **Bearer Tokens** para autenticación. Antes de usar la a
 
 ---
 
-##  Casos de Uso
-
-### 1. Planificación Mensual de Staffing
-Managers pueden planificar cuánto personal necesitan cada mes, establecer objetivos y comparar contra la realidad.
-
-### 2. Reportes Consolidados
-Generar reportes que consoliden el staffing de múltiples divisiones para análisis a nivel empresa.
-
-### 3. Auditoría y Compliance
-Mantener un historial completo de cambios en staffing para auditorías y cumplimiento normativo.
-
-### 4. Análisis de Tendencias
-Analizar cómo evoluciona el staffing en el tiempo para identificar patrones y necesidades futuras.
-
----
-
 ##  Mantenimiento
 
 ### Actualizar Dependencias
@@ -266,112 +231,3 @@ Si encuentras un problema:
    - Screenshots (si aplicable)
 
 ---
-
-##  Contribuir
-
-¿Quieres contribuir a Staffing Month? 
-
-1. Fork el repositorio
-2. Crea una rama: `git checkout -b feature/tu-caracteristica`
-3. Realiza cambios y haz commit: `git commit -m "feat: Descripción"`
-4. Haz push: `git push origin feature/tu-caracteristica`
-5. Abre un Pull Request
-
-Más detalles en [CONTRIBUTING.md](CONTRIBUTING.md)
-
----
-
-##  Requisitos Funcionales
-
-**Interfaz de Usuario**
-- [x] Autenticación con token
-- [x] Selector de división
-- [x] Selector de mes
-- [x] Botón de actualización de BD
-- [x] Botón de descarga
-
-**Funcionalidades Backend**
-- [x] Validación de tokens
-- [x] Gestión de divisiones
-- [x] CRUD de staffing records
-- [x] Generación de reportes
-- [x] Exportación a Excel
-
-**Base de Datos**
-- [x] Tabla de divisiones
-- [x] Tabla de staffing records
-- [x] Relaciones entre tablas
-- [x] Índices para performance
-
----
-
-##  Estadísticas del Proyecto
-
-| Métrica | Valor |
-|---------|-------|
-| **Lenguaje Principal** | JavaScript (Frontend + Backend) |
-| **Líneas de Código** | ~5,000+ |
-| **Tablas en BD** | 2 principales |
-| **Endpoints API** | 15+ |
-| **Tiempo de Carga** | <2 segundos |
-| **Uptime** | 99.9% |
-
----
-
-##  Historial de Versiones
-
-### v1.0 (Diciembre 2025) - Release Inicial
--  MVP funcional
--  Autenticación con tokens
--  Gestión básica de staffing
--  Exportación a Excel
--  Hosting en Render
-
----
-
-##  Contacto y Soporte
-
-| Rol | Contacto |
-|-----|----------|
-| **Desarrollo** | [Tu nombre] |
-| **Base de Datos** | [DBA/Backend Lead] |
-| **Infraestructura** | [DevOps/Render Admin] |
-| **Producto** | [Product Owner] |
-
----
-
-##  Licencia
-
-Este proyecto está bajo la licencia MIT. Ver [LICENSE](LICENSE) para más detalles.
-
----
-
-##  Reconocimientos
-
-Desarrollado con por el equipo de CP360.
-
-**Tecnologías utilizadas:**
-- Node.js y Express
-- PostgreSQL
-- Render
-- Git y GitHub
-
----
-
-##  Wiki y Recursos Adicionales
-
-Explora la [Wiki del Proyecto](wiki) para documentación más detallada:
-
-- [Arquitectura](wiki/Arquitectura)
-- [Base de Datos](wiki/Base-de-Datos)
-- [API Reference](wiki/API-Reference)
-- [Desarrollo](wiki/Desarrollo)
-- [Deploy y Mantenimiento](wiki/Deploy-y-Mantenimiento)
-- [Troubleshooting](wiki/Troubleshooting)
-- [FAQ](wiki/FAQ)
-
----
-
-**¡Gracias por usar Staffing Month! **
-
-¿Tienes preguntas? Consulta la documentación o abre un issue en GitHub.
